@@ -1,0 +1,12 @@
+.completed {
+  text-decoration: line-through !important;
+  color: #6c757d !important;
+  opacity: 0.7;
+}
+
+/* Asegurar que el estilo se aplique incluso con Bootstrap porque los estilos de Bootstrap pueden sobrescribir los estilos personalizados */
+.list-group-item .completed {
+  text-decoration: line-through !important;
+  color: #6c757d !important;
+  opacity: 0.7;
+}
